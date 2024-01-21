@@ -1,1 +1,1 @@
-Welcome to the learning-wiki wiki!
+Welcome to the learning-wiki!
